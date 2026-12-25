@@ -1,0 +1,33 @@
+:root {
+  /* Brand & Palette Tokens (Extracted from modiplast.framer.wiki) */
+  --color-primary: #2762f5;
+  --color-secondary: #1470a8;
+  --color-accent: #4277fc;
+  --color-dark: #01101c;
+  --color-background: #ffffff;
+  --color-surface: #f5f5f5;
+  --color-border: #dcdedd;
+  --color-text: #01101c;
+  --color-muted: #8f8f8f;
+  --color-text-subtle: rgba(74, 74, 74, 0.72);
+  --color-white: #ffffff;
+  --color-white-muted: rgba(255, 255, 255, 0.7);
+
+  /* Typography */
+  --font-heading: 'Manrope', 'Poppins', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Poppins', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Geist Mono', monospace;
+
+  /* Layout & Spacing */
+  --container-width: 1440px;
+  --section-spacing: clamp(4rem, 6.5vw, 6.5rem);
+  --header-height: 80px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  /* Elevation & Motion */
+  --shadow-card: 0 2px 12px rgba(1, 16, 28, 0.06);
+  --shadow-card-hover: 0 18px 40px rgba(1, 16, 28, 0.12);
+  --ease-premium: cubic-bezier(0.22, 1, 0.36, 1);
+}
