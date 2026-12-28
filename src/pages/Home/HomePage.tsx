@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, CheckCircle2, MapPin } from 'lucide-react';
+import { ArrowRight, MapPin } from 'lucide-react';
 import { PageSEO } from '../../components/SEO/PageSEO';
 import { HomeHero } from '../../components/Hero/HomeHero';
 import { ProductCard } from '../../components/ProductCard/ProductCard';
@@ -12,7 +12,7 @@ import { useGsapSectionReveal } from '../../hooks/useGsapReveal';
 
 export default function HomePage() {
   const productsRef = useGsapSectionReveal<HTMLElement>();
-  const aboutRef = useGsapSectionReveal<HTMLElement>();
+  const welcomeRef = useGsapSectionReveal<HTMLElement>();
   const networkRef = useGsapSectionReveal<HTMLElement>();
   const whyRef = useGsapSectionReveal<HTMLElement>();
 
@@ -24,6 +24,7 @@ export default function HomePage() {
         path="/"
       />
 
+      {/* Homepage Hero Video */}
       <HomeHero />
 
       {/* Core Products */}
@@ -53,61 +54,59 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Welcome / About Introduction */}
-      <section ref={aboutRef} className="section-pad bg-[#f5f5f5]">
-        <div className="container-modiplast">
-          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-14">
-            <div className="lg:col-span-6" data-mask-reveal>
-              <div className="overflow-hidden rounded-2xl border border-[#dcdedd] bg-white p-2 shadow-[0_12px_32px_rgba(1,16,28,0.08)]">
-                <img
-                  src="/assets/company/manufacturing-facility.webp"
-                  alt="ModiPlast Exim Pvt. Ltd. Manufacturing Facility in Ahmedabad"
-                  loading="lazy"
-                  className="aspect-[3/2] w-full rounded-xl object-cover"
-                />
-              </div>
-            </div>
+      {/* Dark Industrial Company Introduction Section */}
+      <section
+        ref={welcomeRef}
+        className="relative overflow-hidden bg-[#01101c] py-20 text-white sm:py-28"
+      >
+        <img
+          src="/assets/hero/home-hero-banner.png"
+          alt="ModiPlast industrial manufacturing machinery"
+          loading="lazy"
+          className="absolute inset-0 h-full w-full object-cover opacity-50"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#01101c]/90 via-[#01101c]/80 to-[#01101c]/70" />
 
-            <div className="lg:col-span-6">
-              <span
-                data-reveal
-                className="font-mono-tech inline-block text-xs font-semibold uppercase tracking-[0.16em] text-[#2762f5]"
-              >
-                {COMPANY_INFO.locationTag}
-              </span>
-              <h2 data-reveal className="mt-2 text-3xl font-bold text-[#01101c] sm:text-4xl">
-                Engineering Zero-Leakage Industrial Sealing Solutions
-              </h2>
-              <p data-reveal className="mt-5 text-base leading-relaxed text-[#4a4a4ab3]">
-                {COMPANY_INFO.aboutSummary}
-              </p>
-              <p data-reveal className="mt-4 text-base leading-relaxed text-[#4a4a4ab3]">
-                {COMPANY_INFO.aboutExtended[1]}
-              </p>
+        <div className="container-modiplast relative z-10">
+          <div className="mx-auto max-w-3xl text-center">
+            <h2
+              data-reveal
+              className="text-3xl font-extrabold uppercase tracking-tight text-white sm:text-4xl lg:text-5xl"
+            >
+              WELCOME TO MODIPLAST EXIM PVT. LTD.
+            </h2>
+            <p
+              data-reveal
+              className="mt-3 font-mono-tech text-sm font-semibold uppercase tracking-[0.16em] text-[#4277fc]"
+            >
+              Based in Ahmedabad, Gujarat
+            </p>
+            <p
+              data-reveal
+              className="mt-6 text-base leading-relaxed text-white/85 sm:text-lg"
+            >
+              ModiPlast Exim Pvt. Ltd. is India&apos;s trusted industrial tape manufacturing partner,
+              engineering BIS-certified sealing solutions for the world&apos;s most demanding
+              infrastructure networks.
+            </p>
+            <p
+              data-reveal
+              className="mt-4 text-base leading-relaxed text-white/80 sm:text-lg"
+            >
+              As an officially empanelled vendor for national energy corporations, our high-tonnage
+              manufacturing guarantees uninterrupted supply for global OEM and EPC partners.
+            </p>
 
-              <div data-reveal className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3">
-                {['ISO 9001 Certified', 'BIS IS 14643:1999', 'LERC & CEIL Approved'].map((badge) => (
-                  <div
-                    key={badge}
-                    className="flex items-center gap-2 rounded-lg border border-[#dcdedd] bg-white px-3 py-2 text-xs font-semibold text-[#01101c]"
-                  >
-                    <CheckCircle2 className="h-4 w-4 shrink-0 text-[#2762f5]" />
-                    <span>{badge}</span>
-                  </div>
-                ))}
-              </div>
-
-              <div data-reveal className="mt-8">
-                <MagneticButton>
-                  <Link
-                    to="/about-us"
-                    className="group inline-flex items-center gap-2 rounded-lg bg-[#01101c] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#2762f5]"
-                  >
-                    <span>Read more</span>
-                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                  </Link>
-                </MagneticButton>
-              </div>
+            <div data-reveal className="mt-8 flex justify-center">
+              <MagneticButton>
+                <Link
+                  to="/about-us"
+                  className="group inline-flex items-center gap-2 rounded-lg bg-[#2762f5] px-7 py-3.5 text-sm font-semibold text-white transition-all hover:bg-[#4277fc]"
+                >
+                  <span>Read More</span>
+                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                </Link>
+              </MagneticButton>
             </div>
           </div>
         </div>
@@ -148,14 +147,14 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-7" data-mask-reveal>
-              <div className="group relative overflow-hidden rounded-2xl border border-[#dcdedd] bg-[#f5f5f5] p-4 sm:p-6">
+              <div className="group relative overflow-hidden rounded-2xl border border-[#dcdedd] bg-[#f5f5f5] p-3 sm:p-4">
                 <img
-                  src="/assets/infrastructure/network-map.png"
-                  alt="ModiPlast Supply & Distribution Network Map"
+                  src="/assets/infrastructure/network-bg.jpg"
+                  alt="ModiPlast India Supply & Distribution Network Map"
                   loading="lazy"
-                  className="mx-auto max-h-[420px] w-full object-contain transition-transform duration-500 group-hover:scale-[1.03]"
+                  className="w-full rounded-xl object-cover transition-transform duration-500 group-hover:scale-[1.02]"
                 />
-                <div className="mt-4 flex items-center justify-between border-t border-[#dcdedd] pt-3 text-xs text-[#4a4a4ab3]">
+                <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[#dcdedd] pt-3 text-xs text-[#4a4a4ab3]">
                   <span className="inline-flex items-center gap-1.5 font-medium text-[#01101c]">
                     <MapPin className="h-3.5 w-3.5 text-[#2762f5]" />
                     Pan-India &amp; Global Export Supply Chain

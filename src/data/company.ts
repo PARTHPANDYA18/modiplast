@@ -38,9 +38,9 @@ export const COMPANY_INFO = {
     'This uncompromising commitment to manufacturing excellence has earned us the prestigious BIS 1st Position Award, MSME recognition, and honors at Vibrant Gujarat under the "Make in India" initiative. As a trusted, officially empanelled vendor, we actively secure the supply chains of national energy and industrial giants including BPCL, IOCL, HPCL, Adani Gas, Gujarat Gas, BHEL, and NMDC. Backed by our ongoing capacity expansion, we guarantee uninterrupted, high-tonnage scalability to seamlessly fulfill the complex volume demands of our global EPC and OEM partners.',
   ],
   statistics: [
-    { id: 'clients', value: 600, suffix: '+', label: 'Happy clients' },
-    { id: 'products', value: 200, suffix: '+', label: 'Our Products' },
-    { id: 'established', value: 2010, suffix: '', label: 'Established in the year' },
+    { id: 'established', value: 2000, suffix: '+', label: 'Established in the year' },
+    { id: 'products', value: 56, suffix: '', label: 'Our Products' },
+    { id: 'clients', value: 1000, suffix: '+', label: 'Happy Clients' },
   ],
   whyChooseUs: [
     {

@@ -65,9 +65,9 @@ export default function AboutPage() {
             <div className="space-y-6 lg:col-span-6">
               <div data-mask-reveal className="overflow-hidden rounded-2xl border border-[#dcdedd] bg-[#f5f5f5] p-2">
                 <img
-                  src="/assets/company/manufacturing-facility.webp"
-                  alt="ModiPlast Manufacturing Facility"
-                  className="aspect-[3/2] w-full rounded-xl object-cover"
+                  src="/assets/hero/products-hero.png"
+                  alt="ModiPlast ISO 9001:2015 Certified Industrial Tape Range"
+                  className="w-full rounded-xl object-cover"
                 />
               </div>
               <div data-mask-reveal className="overflow-hidden rounded-2xl border border-[#dcdedd] bg-[#f5f5f5] p-2">

@@ -6,6 +6,7 @@ import { MainLayout } from './layouts/MainLayout';
 const HomePage = lazy(() => import('./pages/Home/HomePage'));
 const AboutPage = lazy(() => import('./pages/About/AboutPage'));
 const ProductsPage = lazy(() => import('./pages/Products/ProductsPage'));
+const ProductDetailPage = lazy(() => import('./pages/Products/ProductDetailPage'));
 const QualityPage = lazy(() => import('./pages/Quality/QualityPage'));
 const ContactPage = lazy(() => import('./pages/Contact/ContactPage'));
 
@@ -27,6 +28,7 @@ export function App() {
               <Route path="/" element={<HomePage />} />
               <Route path="/about-us" element={<AboutPage />} />
               <Route path="/products" element={<ProductsPage />} />
+              <Route path="/products/:slug" element={<ProductDetailPage />} />
               <Route path="/quality-standerds" element={<QualityPage />} />
               <Route path="/quality-standards" element={<Navigate to="/quality-standerds" replace />} />
               <Route path="/contact" element={<ContactPage />} />

@@ -39,10 +39,10 @@ export function ProductCard({ product, index }: ProductCardProps) {
 
         <div className="mt-6 flex items-center justify-between border-t border-[#dcdedd]/70 pt-4">
           <Link
-            to={`/products#${product.slug}`}
+            to={`/products/${product.slug}`}
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#01101c] transition-colors hover:text-[#2762f5]"
           >
-            <span>View details</span>
+            <span>View Details</span>
             <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </Link>
 

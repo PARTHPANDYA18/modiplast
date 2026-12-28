@@ -1,10 +1,9 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { ChevronDown, Menu, Phone, X } from 'lucide-react';
+import { ChevronDown, Menu, X } from 'lucide-react';
 import { NAV_ITEMS } from '../../data/navigation';
 import { PRODUCTS } from '../../data/products';
-import { COMPANY_INFO } from '../../data/company';
 
 export function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -33,9 +32,9 @@ export function Header() {
           : 'border-b border-[#dcdedd]/50 bg-white/90 backdrop-blur-sm'
       }`}
     >
-      <div className="container-modiplast flex h-20 items-center justify-between gap-4">
+      <div className="container-modiplast flex h-20 items-center justify-between gap-6">
         {/* Brand Logo */}
-        <Link to="/" className="flex items-center gap-3 focus:outline-none" aria-label="ModiPlast Home">
+        <Link to="/" className="flex shrink-0 items-center gap-3 focus:outline-none" aria-label="ModiPlast Home">
           <img
             src="/assets/logo/modiplast-logo.png"
             alt="ModiPlast Exim Pvt. Ltd."
@@ -44,7 +43,7 @@ export function Header() {
         </Link>
 
         {/* Desktop Navigation */}
-        <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary Navigation">
+        <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary Navigation">
           {NAV_ITEMS.map((item) => {
             if (item.hasDropdown) {
               const isProductsActive = location.pathname.startsWith('/products');
@@ -87,7 +86,7 @@ export function Header() {
                           {PRODUCTS.map((product) => (
                             <Link
                               key={product.id}
-                              to={`/products#${product.slug}`}
+                              to={`/products/${product.slug}`}
                               className="flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium text-[#01101c] transition-colors hover:bg-[#f5f5f5] hover:text-[#2762f5]"
                             >
                               <img
@@ -132,18 +131,11 @@ export function Header() {
           })}
         </nav>
 
-        {/* Desktop CTA */}
-        <div className="hidden items-center gap-3 lg:flex">
-          <a
-            href={COMPANY_INFO.phoneHref}
-            className="inline-flex items-center gap-2 rounded-lg border border-[#dcdedd] px-3.5 py-2 text-xs font-semibold text-[#01101c] transition-colors hover:border-[#2762f5] hover:text-[#2762f5]"
-          >
-            <Phone className="h-3.5 w-3.5 text-[#2762f5]" />
-            <span>{COMPANY_INFO.phoneDisplay}</span>
-          </a>
+        {/* Desktop CTA (Phone number intentionally removed per customer requirement) */}
+        <div className="hidden shrink-0 items-center lg:flex">
           <Link
             to="/contact#inquiry"
-            className="rounded-lg bg-[#2762f5] px-4 py-2.5 text-xs font-semibold tracking-wide text-white transition-all hover:bg-[#1470a8]"
+            className="rounded-lg bg-[#2762f5] px-5 py-2.5 text-xs font-semibold tracking-wide text-white transition-all hover:bg-[#1470a8]"
           >
             Request Quote
           </Link>
@@ -212,7 +204,7 @@ export function Header() {
                               {PRODUCTS.map((product) => (
                                 <Link
                                   key={product.id}
-                                  to={`/products#${product.slug}`}
+                                  to={`/products/${product.slug}`}
                                   className="py-2 text-sm text-[#4a4a4a] hover:text-[#2762f5]"
                                 >
                                   {product.shortName}
@@ -242,19 +234,12 @@ export function Header() {
                 );
               })}
 
-              <div className="mt-3 flex flex-col gap-2.5 border-t border-[#dcdedd] pt-4">
-                <a
-                  href={COMPANY_INFO.phoneHref}
-                  className="inline-flex items-center justify-center gap-2 rounded-lg border border-[#dcdedd] px-4 py-3 text-sm font-semibold text-[#01101c]"
-                >
-                  <Phone className="h-4 w-4 text-[#2762f5]" />
-                  <span>{COMPANY_INFO.phoneDisplay}</span>
-                </a>
+              <div className="mt-3 border-t border-[#dcdedd] pt-4">
                 <Link
                   to="/contact#inquiry"
-                  className="inline-flex items-center justify-center rounded-lg bg-[#2762f5] px-4 py-3 text-sm font-semibold text-white"
+                  className="inline-flex w-full items-center justify-center rounded-lg bg-[#2762f5] px-4 py-3 text-sm font-semibold text-white"
                 >
-                  Request Business Quote
+                  Request Quote
                 </Link>
               </div>
             </nav>

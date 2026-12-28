@@ -19,10 +19,11 @@ export function StatisticsSection() {
       const counters = el.querySelectorAll<HTMLElement>('[data-counter]');
       counters.forEach((counter) => {
         const target = Number(counter.dataset.target || '0');
-        const obj = { val: target > 1900 ? 1990 : 0 };
+        const obj = { val: 0 };
+        counter.textContent = '0';
         gsap.to(obj, {
           val: target,
-          duration: 1.5,
+          duration: 1.6,
           ease: 'power2.out',
           scrollTrigger: {
             trigger: el,
