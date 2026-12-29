@@ -10,7 +10,7 @@ export function Footer() {
   return (
     <footer
       ref={footerRef}
-      className="border-t-4 border-[#e5292a] bg-[#2b2266] text-white"
+      className="border-t-4 border-[#F12F38] bg-[#2b2266] text-white"
     >
       <div className="container-modiplast py-14 lg:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
@@ -52,7 +52,7 @@ export function Footer() {
                 <li key={item.path}>
                   <Link
                     to={item.path}
-                    className="text-sm font-medium text-white/85 transition-colors hover:text-[#ff6b6b]"
+                    className="text-sm font-medium text-white/85 transition-colors hover:text-[#F12F38]"
                   >
                     {item.label}
                   </Link>
@@ -69,7 +69,7 @@ export function Footer() {
             <div className="mt-4 space-y-5 text-sm text-white/80">
               <div>
                 <p className="flex items-center gap-1.5 font-semibold text-white">
-                  <MapPin className="h-4 w-4 shrink-0 text-[#ff6b6b]" />
+                  <MapPin className="h-4 w-4 shrink-0 text-[#F12F38]" />
                   <span>UNIT 1</span>
                 </p>
                 <p className="mt-1 leading-relaxed">
@@ -79,7 +79,7 @@ export function Footer() {
               </div>
               <div>
                 <p className="flex items-center gap-1.5 font-semibold text-white">
-                  <MapPin className="h-4 w-4 shrink-0 text-[#ff6b6b]" />
+                  <MapPin className="h-4 w-4 shrink-0 text-[#F12F38]" />
                   <span>UNIT 2</span>
                 </p>
                 <p className="mt-1 leading-relaxed">
@@ -98,16 +98,16 @@ export function Footer() {
             <div className="mt-4 flex flex-col gap-3 text-sm text-white/85">
               <a
                 href={COMPANY_INFO.phoneHref}
-                className="inline-flex items-center gap-2.5 transition-colors hover:text-[#ff6b6b]"
+                className="inline-flex items-center gap-2.5 transition-colors hover:text-[#F12F38]"
               >
-                <Phone className="h-4 w-4 shrink-0 text-[#ff6b6b]" />
+                <Phone className="h-4 w-4 shrink-0 text-[#F12F38]" />
                 <span>{COMPANY_INFO.phoneDisplay}</span>
               </a>
               <a
                 href={COMPANY_INFO.emailHref}
-                className="inline-flex items-center gap-2.5 transition-colors hover:text-[#ff6b6b]"
+                className="inline-flex items-center gap-2.5 transition-colors hover:text-[#F12F38]"
               >
-                <Mail className="h-4 w-4 shrink-0 text-[#ff6b6b]" />
+                <Mail className="h-4 w-4 shrink-0 text-[#F12F38]" />
                 <span>{COMPANY_INFO.email}</span>
               </a>
               <p className="pt-2 text-xs text-white/65">{COMPANY_INFO.hours}</p>
@@ -115,9 +115,9 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/15 pt-6 text-xs text-white/65 sm:flex-row sm:items-center">
+        {/* Clean single copyright bottom bar */}
+        <div className="mt-12 border-t border-white/15 pt-6 text-center text-xs text-white/75">
           <p>© {new Date().getFullYear()} ModiPlast Exim Pvt. Ltd. All rights reserved.</p>
-          <p className="font-mono-tech">ISO 9001 Certified · BIS Compliant Manufacturing</p>
         </div>
       </div>
     </footer>

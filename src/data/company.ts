@@ -37,6 +37,32 @@ export const COMPANY_INFO = {
     'We operate an ISO 9001 certified manufacturing facility, producing sealing solutions that strictly comply with BIS IS 14643:1999 (CM/L-7200290412) standards alongside official statutory approvals from LERC and CEIL.',
     'This uncompromising commitment to manufacturing excellence has earned us the prestigious BIS 1st Position Award, MSME recognition, and honors at Vibrant Gujarat under the "Make in India" initiative. As a trusted, officially empanelled vendor, we actively secure the supply chains of national energy and industrial giants including BPCL, IOCL, HPCL, Adani Gas, Gujarat Gas, BHEL, and NMDC. Backed by our ongoing capacity expansion, we guarantee uninterrupted, high-tonnage scalability to seamlessly fulfill the complex volume demands of our global EPC and OEM partners.',
   ],
+  networkTable: [
+    { state: 'Madhya Pradesh', cities: 'Bhopal, Indore, Dabra, Sheopur, Mandsaur, Nimbahera, Ratlam' },
+    { state: 'Karnataka', cities: 'Jorhat, Dibrugarh, Siliguri' },
+    { state: 'Goa', cities: 'Bangalore, Hubli' },
+    { state: 'West Bengal', cities: 'Goa' },
+    { state: 'Andhra Pradesh', cities: 'Asansol, Kolkata, Kharagpur, Raniganj' },
+    { state: 'South India', cities: 'Hyderabad, Vijayawada, Pondicherry, Karimnagar' },
+    { state: 'Uttar Pradesh', cities: 'Agra, Banaras, Lucknow, Kanpur' },
+    {
+      state: 'Rajasthan',
+      cities: 'Jaipur, Bhilwara, Chittorgarh, Dungarpur, Sumerpur, Udaipur, Jodhpur, Kota, Bikaner, Sikar',
+    },
+    { state: 'Delhi', cities: 'Delhi' },
+    { state: 'Chhattisgarh', cities: 'Raipur, Raigarh, Bilaspur, Ranchi' },
+    { state: 'Punjab', cities: 'Ludhiana, Jalandhar, Amritsar' },
+    { state: 'Haryana', cities: 'Karnal, Sirsa, Hisar, Rewari' },
+    {
+      state: 'Maharashtra',
+      cities: 'Solapur, Kolhapur, Tembhurni, Ahmednagar, Vasai, Mumbai, Nashik, Jalgaon, Shahada, Dhule',
+    },
+    {
+      state: 'Gujarat',
+      cities:
+        'Vadodara, Surat, Ahmedabad, Rajkot, Junagadh, Surendranagar, Halvad, Mehsana, Deesa, Amreli, Bhuj, Patan, Gandhidham, Mahuva, Wankaner',
+    },
+  ],
   statistics: [
     { id: 'established', value: 2000, suffix: '+', label: 'Established in the year' },
     { id: 'products', value: 56, suffix: '', label: 'Our Products' },

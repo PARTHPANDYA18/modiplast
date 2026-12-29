@@ -27,16 +27,16 @@ export default function ProductDetailPage() {
       />
 
       {/* Product Hero Banner */}
-      <section className="relative overflow-hidden bg-[#01101c] py-14 text-white sm:py-20">
+      <section className="relative overflow-hidden bg-[#1E2257] py-14 text-white sm:py-20">
         <img
           src={product.bannerImage}
           alt={product.name}
           className="absolute inset-0 h-full w-full object-cover opacity-35"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#01101c] via-[#01101c]/88 to-[#01101c]/55" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#1E2257]/94 via-[#1E2257]/84 to-[#01101c]/60" />
 
         <div className="container-modiplast relative z-10">
-          <nav aria-label="Breadcrumb" className="mb-4 flex flex-wrap items-center gap-2 text-xs text-white/65">
+          <nav aria-label="Breadcrumb" className="mb-4 flex flex-wrap items-center gap-2 text-xs text-white/70">
             <Link to="/" className="hover:text-white">
               HOME
             </Link>
@@ -49,24 +49,25 @@ export default function ProductDetailPage() {
           </nav>
 
           {product.standardRef && (
-            <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3.5 py-1.5 backdrop-blur-sm">
-              <ShieldCheck className="h-4 w-4 text-[#4277fc]" />
-              <span className="font-mono-tech text-xs text-white/90">{product.standardRef}</span>
+            <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 backdrop-blur-sm">
+              <ShieldCheck className="h-4 w-4 text-[#F12F38]" />
+              <span className="font-mono-tech text-xs text-white/95">{product.standardRef}</span>
             </div>
           )}
 
           <h1 className="max-w-3xl text-3xl font-extrabold tracking-tight sm:text-5xl">
             {product.name}
           </h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/80 sm:text-lg">
+          <div className="mt-4 h-1 w-16 rounded-full bg-[#F12F38]" />
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
             {product.introduction}
           </p>
 
           <div className="mt-7 flex flex-wrap items-center gap-4">
             <MagneticButton>
               <Link
-                to={`/contact?product=${encodeURIComponent(product.name)}#inquiry`}
-                className="inline-flex items-center gap-2 rounded-lg bg-[#2762f5] px-6 py-3.5 text-sm font-semibold text-white transition-all hover:bg-[#4277fc]"
+                to={`/contact?product=${encodeURIComponent(product.name)}`}
+                className="inline-flex items-center gap-2 rounded-lg bg-[#F12F38] px-6 py-3.5 text-sm font-semibold text-white transition-all hover:bg-[#d42029]"
               >
                 <span>Inquire About This Product</span>
                 <ArrowRight className="h-4 w-4" />
@@ -74,7 +75,7 @@ export default function ProductDetailPage() {
             </MagneticButton>
             <Link
               to="/products"
-              className="inline-flex items-center gap-2 rounded-lg border border-white/25 bg-white/5 px-5 py-3.5 text-sm font-semibold text-white transition-colors hover:border-white/50 hover:bg-white/10"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/30 bg-white/5 px-5 py-3.5 text-sm font-semibold text-white transition-colors hover:border-white/60 hover:bg-white/10"
             >
               <ArrowLeft className="h-4 w-4" />
               <span>All Products</span>
@@ -98,14 +99,14 @@ export default function ProductDetailPage() {
               </div>
 
               <div className="mt-5 flex flex-wrap items-center gap-2 rounded-xl border border-[#dcdedd] bg-[#f5f5f5] p-4">
-                <Tag className="h-4 w-4 text-[#2762f5]" />
-                <span className="text-xs font-semibold uppercase tracking-wider text-[#01101c]">
+                <Tag className="h-4 w-4 text-[#F12F38]" />
+                <span className="text-xs font-semibold uppercase tracking-wider text-[#1E2257]">
                   Available Brands:
                 </span>
                 {product.brands.map((brand) => (
                   <span
                     key={brand}
-                    className="rounded-md bg-white px-2.5 py-1 text-xs font-bold text-[#2762f5] shadow-sm"
+                    className="rounded-md bg-white px-2.5 py-1 text-xs font-bold text-[#F12F38] shadow-sm"
                   >
                     {brand}
                   </span>
@@ -116,10 +117,10 @@ export default function ProductDetailPage() {
             {/* Right Information Column */}
             <div className="space-y-8 lg:col-span-7">
               <div data-reveal>
-                <span className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#2762f5]">
+                <span className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#F12F38]">
                   Product Overview
                 </span>
-                <h2 className="mt-2 text-2xl font-bold text-[#01101c] sm:text-3xl">
+                <h2 className="mt-2 text-2xl font-bold text-[#1E2257] sm:text-3xl">
                   Industrial Overview &amp; Performance
                 </h2>
                 <p className="mt-4 text-base leading-relaxed text-[#4a4a4ab3]">
@@ -129,11 +130,11 @@ export default function ProductDetailPage() {
 
               {/* Key Features */}
               <div data-reveal className="rounded-2xl border border-[#dcdedd] bg-[#f5f5f5] p-6">
-                <h3 className="text-lg font-bold text-[#01101c]">Key Features</h3>
+                <h3 className="text-lg font-bold text-[#1E2257]">Key Features</h3>
                 <ul className="mt-4 space-y-3">
                   {product.features.map((feature) => (
                     <li key={feature} className="flex items-start gap-3 text-sm text-[#01101c]">
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#2762f5]" />
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#F12F38]" />
                       <span className="leading-relaxed">{feature}</span>
                     </li>
                   ))}
@@ -142,7 +143,7 @@ export default function ProductDetailPage() {
 
               {/* Verified Specifications */}
               <div data-reveal>
-                <h3 className="text-lg font-bold text-[#01101c]">Specifications &amp; Compliance</h3>
+                <h3 className="text-lg font-bold text-[#1E2257]">Specifications &amp; Compliance</h3>
                 <div className="mt-4 overflow-hidden rounded-xl border border-[#dcdedd]">
                   <dl className="divide-y divide-[#dcdedd]">
                     {product.specifications.map((spec) => (
@@ -153,7 +154,7 @@ export default function ProductDetailPage() {
                         <dt className="text-xs font-semibold uppercase tracking-wider text-[#8f8f8f]">
                           {spec.label}
                         </dt>
-                        <dd className="text-sm font-semibold text-[#01101c] sm:col-span-2">
+                        <dd className="text-sm font-semibold text-[#1E2257] sm:col-span-2">
                           {spec.value}
                         </dd>
                       </div>
@@ -164,14 +165,14 @@ export default function ProductDetailPage() {
 
               {/* Applications */}
               <div data-reveal>
-                <h3 className="text-lg font-bold text-[#01101c]">Primary Applications</h3>
+                <h3 className="text-lg font-bold text-[#1E2257]">Primary Applications</h3>
                 <div className="mt-3 flex flex-wrap gap-2.5">
                   {product.applications.map((app) => (
                     <span
                       key={app}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-[#dcdedd] bg-white px-4 py-2 text-xs font-semibold text-[#01101c]"
+                      className="inline-flex items-center gap-1.5 rounded-full border border-[#dcdedd] bg-white px-4 py-2 text-xs font-semibold text-[#1E2257]"
                     >
-                      <CheckCircle2 className="h-3.5 w-3.5 text-[#2762f5]" />
+                      <CheckCircle2 className="h-3.5 w-3.5 text-[#F12F38]" />
                       {app}
                     </span>
                   ))}
@@ -181,17 +182,17 @@ export default function ProductDetailPage() {
               {/* Inquiry Callout */}
               <div
                 data-reveal
-                className="flex flex-col items-start justify-between gap-4 rounded-2xl bg-[#01101c] p-6 text-white sm:flex-row sm:items-center"
+                className="flex flex-col items-start justify-between gap-4 rounded-2xl bg-[#1E2257] p-6 text-white sm:flex-row sm:items-center"
               >
                 <div>
                   <h3 className="text-lg font-bold">Need Bulk Pricing or Custom Supply?</h3>
-                  <p className="mt-1 text-sm text-white/75">
-                    Send an inquiry with {product.shortName} preselected for our sales team.
+                  <p className="mt-1 text-sm text-white/80">
+                    Connect with our sales team regarding {product.shortName}.
                   </p>
                 </div>
                 <Link
-                  to={`/contact?product=${encodeURIComponent(product.name)}#inquiry`}
-                  className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#2762f5] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#4277fc]"
+                  to={`/contact?product=${encodeURIComponent(product.name)}`}
+                  className="inline-flex shrink-0 items-center gap-2 rounded-lg bg-[#F12F38] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#d42029]"
                 >
                   <span>Request Quote</span>
                   <ArrowRight className="h-4 w-4" />
@@ -207,14 +208,14 @@ export default function ProductDetailPage() {
         <div className="container-modiplast">
           <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end" data-reveal>
             <div>
-              <span className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#2762f5]">
+              <span className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#F12F38]">
                 Explore More
               </span>
-              <h2 className="mt-2 text-2xl font-bold text-[#01101c] sm:text-3xl">Related Products</h2>
+              <h2 className="mt-2 text-2xl font-bold text-[#1E2257] sm:text-3xl">Related Products</h2>
             </div>
             <Link
               to="/products"
-              className="group inline-flex items-center gap-2 text-sm font-semibold text-[#2762f5] hover:text-[#1470a8]"
+              className="group inline-flex items-center gap-2 text-sm font-semibold text-[#F12F38] hover:text-[#1E2257]"
             >
               <span>View All 6 Categories</span>
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />

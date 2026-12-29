@@ -1,8 +1,14 @@
 :root {
-  /* Brand & Palette Tokens (Extracted from modiplast.framer.wiki) */
+  /* ModiPlast Official Logo Brand Colors */
+  --brand-red: #f12f38;
+  --brand-red-dark: #d42029;
+  --brand-navy: #1e2257;
+  --brand-purple: #2b2266;
+
+  /* Core Palette Tokens */
   --color-primary: #2762f5;
   --color-secondary: #1470a8;
-  --color-accent: #4277fc;
+  --color-accent: #f12f38;
   --color-dark: #01101c;
   --color-background: #ffffff;
   --color-surface: #f5f5f5;

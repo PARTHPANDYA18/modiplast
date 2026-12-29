@@ -32,14 +32,15 @@ export default function HomePage() {
         <div className="container-modiplast">
           <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end" data-reveal>
             <div>
-              <span className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#2762f5]">
+              <span className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#F12F38]">
                 Our Craft
               </span>
-              <h2 className="mt-2 text-3xl font-bold text-[#01101c] sm:text-4xl">Core Products</h2>
+              <h2 className="mt-2 text-3xl font-bold text-[#1E2257] sm:text-4xl">Core Products</h2>
+              <div className="mt-3 h-1 w-14 rounded-full bg-[#F12F38]" />
             </div>
             <Link
               to="/products"
-              className="group inline-flex items-center gap-2 text-sm font-semibold text-[#2762f5] transition-colors hover:text-[#1470a8]"
+              className="group inline-flex items-center gap-2 text-sm font-semibold text-[#F12F38] transition-colors hover:text-[#1E2257]"
             >
               <span>View Full Catalogue</span>
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -54,21 +55,22 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Dark Industrial Company Introduction Section */}
+      {/* Dark Industrial Company Introduction Section (Tape Manufacturing Collage Background) */}
       <section
         ref={welcomeRef}
-        className="relative overflow-hidden bg-[#01101c] py-20 text-white sm:py-28"
+        className="relative overflow-hidden bg-[#1E2257] py-20 text-white sm:py-28"
       >
         <img
-          src="/assets/hero/home-hero-banner.png"
-          alt="ModiPlast industrial manufacturing machinery"
+          src="/assets/company/client-logos-strip.png"
+          alt="ModiPlast industrial adhesive tape manufacturing and tape rolls"
           loading="lazy"
-          className="absolute inset-0 h-full w-full object-cover opacity-50"
+          className="absolute inset-0 h-full w-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#01101c]/90 via-[#01101c]/80 to-[#01101c]/70" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#01101c]/90 via-[#1E2257]/82 to-[#01101c]/88" />
 
         <div className="container-modiplast relative z-10">
           <div className="mx-auto max-w-3xl text-center">
+            <div data-reveal className="mx-auto mb-5 h-1 w-16 rounded-full bg-[#F12F38]" />
             <h2
               data-reveal
               className="text-3xl font-extrabold uppercase tracking-tight text-white sm:text-4xl lg:text-5xl"
@@ -77,13 +79,13 @@ export default function HomePage() {
             </h2>
             <p
               data-reveal
-              className="mt-3 font-mono-tech text-sm font-semibold uppercase tracking-[0.16em] text-[#4277fc]"
+              className="mt-3 font-mono-tech text-sm font-semibold uppercase tracking-[0.16em] text-[#ff6b72]"
             >
               Based in Ahmedabad, Gujarat
             </p>
             <p
               data-reveal
-              className="mt-6 text-base leading-relaxed text-white/85 sm:text-lg"
+              className="mt-6 text-base leading-relaxed text-white/90 sm:text-lg"
             >
               ModiPlast Exim Pvt. Ltd. is India&apos;s trusted industrial tape manufacturing partner,
               engineering BIS-certified sealing solutions for the world&apos;s most demanding
@@ -91,7 +93,7 @@ export default function HomePage() {
             </p>
             <p
               data-reveal
-              className="mt-4 text-base leading-relaxed text-white/80 sm:text-lg"
+              className="mt-4 text-base leading-relaxed text-white/85 sm:text-lg"
             >
               As an officially empanelled vendor for national energy corporations, our high-tonnage
               manufacturing guarantees uninterrupted supply for global OEM and EPC partners.
@@ -101,7 +103,7 @@ export default function HomePage() {
               <MagneticButton>
                 <Link
                   to="/about-us"
-                  className="group inline-flex items-center gap-2 rounded-lg bg-[#2762f5] px-7 py-3.5 text-sm font-semibold text-white transition-all hover:bg-[#4277fc]"
+                  className="group inline-flex items-center gap-2 rounded-lg bg-[#F12F38] px-7 py-3.5 text-sm font-semibold text-white transition-all hover:bg-[#d42029]"
                 >
                   <span>Read More</span>
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
@@ -112,20 +114,21 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Our Network */}
+      {/* Our Network (Map + Restored State/City Table) */}
       <section ref={networkRef} className="section-pad relative overflow-hidden bg-white">
         <div className="container-modiplast">
           <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <span
                 data-reveal
-                className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#2762f5]"
+                className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#F12F38]"
               >
                 Global &amp; Domestic Reach
               </span>
-              <h2 data-reveal className="mt-2 text-3xl font-bold text-[#01101c] sm:text-4xl">
+              <h2 data-reveal className="mt-2 text-3xl font-bold text-[#1E2257] sm:text-4xl">
                 Our Network
               </h2>
+              <div data-reveal className="mt-3 h-1 w-14 rounded-full bg-[#F12F38]" />
               <p data-reveal className="mt-4 text-base leading-relaxed text-[#4a4a4ab3]">
                 As an officially empanelled vendor, we actively secure the supply chains of national energy
                 and industrial giants including {COMPANY_INFO.empanelledClients.join(', ')}, while scaling
@@ -140,7 +143,7 @@ export default function HomePage() {
                   loading="lazy"
                 />
                 <div>
-                  <p className="text-sm font-bold text-[#01101c]">Ahmedabad Manufacturing Hubs</p>
+                  <p className="text-sm font-bold text-[#1E2257]">Ahmedabad Manufacturing Hubs</p>
                   <p className="text-xs text-[#4a4a4ab3]">Unit-1 Naroda GIDC &amp; Unit-2 Odhav GIDC</p>
                 </div>
               </div>
@@ -155,13 +158,52 @@ export default function HomePage() {
                   className="w-full rounded-xl object-cover transition-transform duration-500 group-hover:scale-[1.02]"
                 />
                 <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[#dcdedd] pt-3 text-xs text-[#4a4a4ab3]">
-                  <span className="inline-flex items-center gap-1.5 font-medium text-[#01101c]">
-                    <MapPin className="h-3.5 w-3.5 text-[#2762f5]" />
+                  <span className="inline-flex items-center gap-1.5 font-medium text-[#1E2257]">
+                    <MapPin className="h-3.5 w-3.5 text-[#F12F38]" />
                     Pan-India &amp; Global Export Supply Chain
                   </span>
                   <span className="font-mono-tech">EPC · OEM · Energy</span>
                 </div>
               </div>
+            </div>
+          </div>
+
+          {/* Restored Our Network Distribution Table */}
+          <div data-reveal className="mt-12">
+            <div className="overflow-x-auto rounded-xl border border-[#dcdedd] bg-white shadow-[0_4px_20px_rgba(1,16,28,0.06)]">
+              <table className="w-full min-w-[600px] border-collapse text-left">
+                <thead>
+                  <tr className="bg-[#F12F38] text-white">
+                    <th
+                      scope="col"
+                      className="w-[34%] border-r border-white/25 px-6 py-4 text-sm font-bold uppercase tracking-wider sm:text-base"
+                    >
+                      STATE / REGION
+                    </th>
+                    <th
+                      scope="col"
+                      className="px-6 py-4 text-sm font-bold uppercase tracking-wider sm:text-base"
+                    >
+                      CITY
+                    </th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#dcdedd]">
+                  {COMPANY_INFO.networkTable.map((row, idx) => (
+                    <tr
+                      key={row.state}
+                      className={idx % 2 === 0 ? 'bg-white' : 'bg-[#f8f9fb]'}
+                    >
+                      <td className="border-r border-[#dcdedd] px-6 py-3.5 text-sm font-bold text-[#1E2257]">
+                        {row.state}
+                      </td>
+                      <td className="px-6 py-3.5 text-sm leading-relaxed text-[#01101c]/85">
+                        {row.cities}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </div>
         </div>
@@ -174,10 +216,13 @@ export default function HomePage() {
       <section ref={whyRef} className="section-pad bg-white">
         <div className="container-modiplast">
           <div className="mx-auto max-w-2xl text-center" data-reveal>
-            <span className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#2762f5]">
+            <span className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#1E2257]">
               Manufacturing Advantage
             </span>
-            <h2 className="mt-2 text-3xl font-bold text-[#01101c] sm:text-4xl">Why Choose Us?</h2>
+            <h2 className="mt-2 text-3xl font-extrabold text-[#F12F38] sm:text-4xl">
+              Why Choose Us?
+            </h2>
+            <div className="mx-auto mt-3 h-1 w-16 rounded-full bg-[#F12F38]" />
           </div>
 
           <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -185,12 +230,12 @@ export default function HomePage() {
               <div
                 key={item.number}
                 data-reveal
-                className="group rounded-2xl border border-[#dcdedd] bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#2762f5] hover:shadow-[0_14px_32px_rgba(1,16,28,0.08)]"
+                className="group rounded-2xl border border-[#dcdedd] bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#F12F38] hover:shadow-[0_14px_32px_rgba(1,16,28,0.08)]"
               >
-                <span className="font-mono-tech inline-flex h-10 w-10 items-center justify-center rounded-lg bg-[#f5f5f5] text-sm font-bold text-[#2762f5] transition-colors group-hover:bg-[#2762f5] group-hover:text-white">
+                <span className="font-mono-tech inline-flex h-10 w-10 items-center justify-center rounded-lg bg-[#F12F38]/10 text-sm font-bold text-[#F12F38] transition-colors group-hover:bg-[#F12F38] group-hover:text-white">
                   {item.number}
                 </span>
-                <h3 className="mt-5 text-lg font-bold text-[#01101c]">{item.title}</h3>
+                <h3 className="mt-5 text-lg font-bold text-[#1E2257]">{item.title}</h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-[#4a4a4ab3]">{item.description}</p>
               </div>
             ))}
@@ -198,32 +243,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Our Brands */}
+      {/* Our Brands (Blue CTA banner intentionally removed per customer requirement) */}
       <BrandSection />
-
-      {/* Business Inquiry CTA */}
-      <section className="bg-[#1470a8] py-14 text-white sm:py-16">
-        <div className="container-modiplast flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
-          <div>
-            <h2 className="text-2xl font-bold text-white sm:text-3xl">
-              Need High-Tonnage Industrial Tape Supply?
-            </h2>
-            <p className="mt-2 max-w-2xl text-sm text-white/85 sm:text-base">
-              Connect with our Ahmedabad manufacturing team for BIS-certified PTFE, PVC, Bitumen, Butyl,
-              Rubber, and Drywall tapes under Rio &amp; Elite brands.
-            </p>
-          </div>
-          <MagneticButton>
-            <Link
-              to="/contact#inquiry"
-              className="inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3.5 text-sm font-semibold text-[#01101c] transition-all hover:bg-[#01101c] hover:text-white"
-            >
-              <span>Send Business Inquiry</span>
-              <ArrowRight className="h-4 w-4" />
-            </Link>
-          </MagneticButton>
-        </div>
-      </section>
     </>
   );
 }
