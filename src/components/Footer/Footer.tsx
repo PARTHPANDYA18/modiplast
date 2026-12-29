@@ -14,29 +14,31 @@ export function Footer() {
     >
       <div className="container-modiplast py-14 lg:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">
-          {/* Column 1: Logo & Tagline */}
+          {/* Column 1: Company Name, Tagline & Badges (logo removed per request) */}
           <div className="lg:col-span-3" data-reveal>
             <Link to="/" className="inline-block">
-              <img
-                src="/assets/logo/modiplast-logo.png"
-                alt="ModiPlast Exim Pvt. Ltd."
-                className="h-11 w-auto object-contain brightness-0 invert"
-              />
+              <span className="font-heading text-2xl font-extrabold tracking-tight text-white">
+                ModiPlast
+              </span>
+              <span className="block text-xs font-semibold uppercase tracking-[0.18em] text-white/75">
+                Exim Pvt. Ltd.
+              </span>
             </Link>
+            <div className="mt-3 h-1 w-12 rounded-full bg-[#F12F38]" />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/90 sm:text-base">
               {COMPANY_INFO.tagline}
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <img
                 src="/assets/logo/footer-badge.png"
-                alt="ModiPlast Mark"
-                className="h-11 w-auto object-contain"
+                alt="Make in India"
+                className="h-10 w-auto object-contain opacity-90"
                 loading="lazy"
               />
               <img
                 src="/assets/logo/make-in-india-badge.png"
-                alt="Make in India"
-                className="h-11 w-auto object-contain"
+                alt="ISO Certified, BIS IS 14643:1999, Premium Quality"
+                className="h-10 w-auto object-contain opacity-90"
                 loading="lazy"
               />
             </div>
