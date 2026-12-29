@@ -24,20 +24,23 @@ export default function AboutPage() {
         <img
           src="/assets/hero/about-contact-hero.png"
           alt="ModiPlast Exim Pvt. Ltd. About Us"
-          className="absolute inset-0 h-full w-full object-cover opacity-35"
+          className="absolute inset-0 h-full w-full object-cover object-center opacity-95"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#1E2257]/92 via-[#1E2257]/80 to-[#01101c]/60" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#1E2257]/80 via-[#1E2257]/45 to-[#1E2257]/15" />
         <div className="container-modiplast relative z-10">
-          <nav aria-label="Breadcrumb" className="mb-4 flex items-center gap-2 text-xs text-white/70">
+          <nav
+            aria-label="Breadcrumb"
+            className="mb-4 flex items-center gap-2 text-xs font-medium text-white/90 drop-shadow-[0_1px_6px_rgba(1,16,28,0.65)]"
+          >
             <Link to="/" className="hover:text-white">HOME</Link>
             <ChevronRight className="h-3.5 w-3.5" />
             <span className="text-white">ABOUT US</span>
           </nav>
-          <h1 className="text-3xl font-extrabold tracking-tight sm:text-5xl">
+          <h1 className="text-3xl font-extrabold tracking-tight text-white drop-shadow-[0_2px_12px_rgba(1,16,28,0.65)] sm:text-5xl">
             About ModiPlast Exim Pvt. Ltd.
           </h1>
-          <div className="mt-4 h-1 w-16 rounded-full bg-[#F12F38]" />
-          <p className="mt-4 max-w-2xl text-base text-white/85 sm:text-lg">
+          <div className="mt-4 h-1 w-16 rounded-full bg-[#F12F38] shadow-sm" />
+          <p className="mt-4 max-w-2xl text-base font-medium text-white/95 drop-shadow-[0_1px_8px_rgba(1,16,28,0.65)] sm:text-lg">
             {COMPANY_INFO.locationTag} — {COMPANY_INFO.tagline}
           </p>
         </div>
