@@ -10,7 +10,7 @@ export const PTFE_CATEGORY: ProductCategory = {
   bannerImage: '/assets/products/ptfe-thread-seal-banner.png',
   standardRef: 'BIS IS 14643:1999 (CM/L-7200290412)',
   introduction:
-    'Manufactured at our ISO 9001 certified Ahmedabad facility across five density grades — ECO, Prime, Standard, Gold, and Elite — covering everyday plumbing fittings through BIS-certified high-pressure PNG, CNG, and LPG gas connections.',
+    'Manufactured at our ISO 9001 certified Ahmedabad facility across five density grades — ECO, Standard, Prime, Gold, and Elite — covering everyday plumbing fittings through BIS-certified high-pressure PNG, CNG, and LPG gas connections.',
   description:
     'Precision-cut PTFE thread seal tapes engineered for smooth, uniform wrapping, flexibility, and dependable zero-leakage sealing across plumbing, hardware, solvent, UPVC/CPVC, oil, gas, and petroleum pipeline systems.',
   brands: ['Rio', 'Elite'],
@@ -22,7 +22,7 @@ export const PTFE_CATEGORY: ProductCategory = {
   ],
   specifications: [
     { label: 'Standard Compliance', value: 'BIS IS 14643:1999 (CM/L-7200290412)' },
-    { label: 'Available Variants', value: 'ECO, Prime, Standard, Gold, Elite (5 Grades)' },
+    { label: 'Available Variants', value: 'ECO, Standard, Prime, Gold, Elite (5 Grades)' },
     { label: 'Density Range', value: '0.20 g/cm³ – 0.60 g/cm³' },
     { label: 'Quality System', value: 'ISO 9001 Certified (QMS & QAP)' },
     { label: 'Available Brands', value: 'Rio, Elite' },
@@ -60,30 +60,6 @@ export const PTFE_CATEGORY: ProductCategory = {
       applications: ['Plumbing Fittings', 'Hardware Fittings', 'General Household Sealing'],
     },
     {
-      id: 'ptfe-prime',
-      code: 'PRIME',
-      name: 'Prime PTFE Thread Seal Tape',
-      subtitle: '12.5 mm × 0.1 mm × 10 m | 0.35 g/cm³ Density',
-      image: '/assets/products/ptfe/prime/prime.png',
-      imageFit: 'contain',
-      description:
-        'Precision-cut 12.5 mm width with ultra-thin 0.1 mm thickness for smooth, uniform wrapping. Engineered at 0.35 g/cm³ density to deliver excellent sealing, flexibility, and leak resistance across plumbing, industrial, solvent, and UPVC/CPVC fittings.',
-      specs: [
-        { label: 'Width', value: '12.5 mm' },
-        { label: 'Thickness', value: '0.1 mm' },
-        { label: 'Length', value: '10 m' },
-        { label: 'Density', value: '0.35 g/cm³' },
-        { label: 'Brand', value: 'Rio' },
-      ],
-      features: [
-        '0.35 g/cm³ higher-density sealing',
-        'Smooth, uniform wrapping',
-        'Solvent-compatible performance',
-        'Optimized 10-meter length',
-      ],
-      applications: ['Plumbing Fittings', 'Industrial Fittings', 'Solvent, UPVC & CPVC Fittings'],
-    },
-    {
       id: 'ptfe-standard',
       code: 'STANDARD',
       name: 'Standard PTFE Thread Seal Tape',
@@ -106,6 +82,30 @@ export const PTFE_CATEGORY: ProductCategory = {
         'Efficient 10-meter spool length',
       ],
       applications: ['Plumbing Fittings', 'Hardware Fittings', 'Everyday Thread Sealing'],
+    },
+    {
+      id: 'ptfe-prime',
+      code: 'PRIME',
+      name: 'Prime PTFE Thread Seal Tape',
+      subtitle: '12.5 mm × 0.1 mm × 10 m | 0.35 g/cm³ Density',
+      image: '/assets/products/ptfe/prime/prime.png',
+      imageFit: 'contain',
+      description:
+        'Precision-cut 12.5 mm width with ultra-thin 0.1 mm thickness for smooth, uniform wrapping. Engineered at 0.35 g/cm³ density to deliver excellent sealing, flexibility, and leak resistance across plumbing, industrial, solvent, and UPVC/CPVC fittings.',
+      specs: [
+        { label: 'Width', value: '12.5 mm' },
+        { label: 'Thickness', value: '0.1 mm' },
+        { label: 'Length', value: '10 m' },
+        { label: 'Density', value: '0.35 g/cm³' },
+        { label: 'Brand', value: 'Rio' },
+      ],
+      features: [
+        '0.35 g/cm³ higher-density sealing',
+        'Smooth, uniform wrapping',
+        'Solvent-compatible performance',
+        'Optimized 10-meter length',
+      ],
+      applications: ['Plumbing Fittings', 'Industrial Fittings', 'Solvent, UPVC & CPVC Fittings'],
     },
     {
       id: 'ptfe-gold',
@@ -163,8 +163,8 @@ export const PTFE_CATEGORY: ProductCategory = {
   ],
   gallery: [
     { src: '/assets/products/ptfe/eco/eco.png', alt: 'ECO PTFE Thread Seal Tape' },
-    { src: '/assets/products/ptfe/prime/prime.png', alt: 'Prime PTFE Thread Seal Tape' },
     { src: '/assets/products/ptfe/standard/standard.jpg', alt: 'Standard PTFE Thread Seal Tape' },
+    { src: '/assets/products/ptfe/prime/prime.png', alt: 'Prime PTFE Thread Seal Tape' },
     { src: '/assets/products/ptfe/gold/gold.png', alt: 'Gold PTFE Thread Seal Tape' },
     { src: '/assets/products/ptfe/elite/elite.png', alt: 'Elite PTFE Thread Seal Tape' },
   ],
