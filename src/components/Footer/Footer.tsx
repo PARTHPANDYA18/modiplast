@@ -10,7 +10,7 @@ export function Footer() {
   return (
     <footer
       ref={footerRef}
-      className="border-t-4 border-[#F12F38] bg-[#2b2266] text-white"
+      className="bg-[#2b2266] text-white"
     >
       <div className="container-modiplast py-14 lg:py-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12">

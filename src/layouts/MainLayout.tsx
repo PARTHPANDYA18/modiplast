@@ -3,6 +3,7 @@ import { Outlet, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Header } from '../components/Header/Header';
 import { Footer } from '../components/Footer/Footer';
+import { FooterMarquee } from '../components/Footer/FooterMarquee';
 import { Preloader } from '../components/Animation/Preloader';
 import { ScrollProgress } from '../components/Animation/ScrollProgress';
 import { useLenisScroll } from '../hooks/useLenisScroll';
@@ -40,6 +41,7 @@ export function MainLayout() {
           </motion.div>
         </AnimatePresence>
       </main>
+      <FooterMarquee />
       <Footer />
     </div>
   );

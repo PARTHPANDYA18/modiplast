@@ -1,0 +1,115 @@
+import type { ProductCategory } from './types';
+
+export const DRYWALL_CATEGORY: ProductCategory = {
+  id: 'drywall',
+  slug: 'drywall-tapes',
+  name: 'Adhesive & Non-Adhesive Fiberglass Mesh Tapes (Drywall Tapes)',
+  shortName: 'Drywall Tapes',
+  subtitle: 'High-Strength Self-Adhesive & Non-Adhesive Fiberglass Mesh Reinforcement',
+  cardImage: '/assets/products/drywall-mesh-card.png',
+  bannerImage: '/assets/products/drywall-mesh-banner.png',
+  introduction:
+    'Manufactured from 100% woven fiberglass mesh for superior joint reinforcement across drywall, gypsum board, plaster, cement, and exterior wall systems. Available in both Self-Adhesive and Non-Adhesive reinforcement formats.',
+  description:
+    'Provides crack resistance, strong adhesion (on self-adhesive grade), moisture and mold resistance, and reliable durability for interior and exterior construction and renovation projects.',
+  brands: ['Rio'],
+  features: [
+    '100% Woven Fiberglass Mesh',
+    'High Strength-to-Weight Ratio',
+    'Prevents Cracks, Blisters & Bubbles',
+    'Moisture & Mold Resistant',
+    'No Pre-Plastering Required (Self-Adhesive)',
+    'Compatible with Cement & Joint Compounds',
+    'Easy to Cut & Apply',
+    'Suitable for Interior & Exterior Applications',
+  ],
+  specifications: [
+    { label: 'Material', value: '100% Woven Fiberglass Mesh' },
+    { label: 'Formats', value: 'Self-Adhesive (65 GSM) & Non-Adhesive (45–145 GSM)' },
+    { label: 'Standard Length', value: '50 Meter (Custom lengths available)' },
+    { label: 'Brand', value: 'Rio' },
+  ],
+  applications: [
+    'Drywall Joint Reinforcement',
+    'Gypsum Board Joint Taping',
+    'Crack & Drywall Repairs',
+    'Plasterboard & Cement Plaster Reinforcement',
+    'Stucco & EIFS Exterior Wall Systems',
+    'Backer Board Preparation & Tile Installation',
+  ],
+  whyChooseRio: [
+    'Premium 100% fiberglass mesh',
+    'Strong acrylic adhesive for reliable bonding',
+    'Prevents joint cracking',
+    'Moisture and mold resistant',
+    'Available in multiple GSM options',
+    'OEM & Private Label Manufacturing Available',
+  ],
+  variants: [
+    {
+      id: 'drywall-self-adhesive',
+      code: 'SELF-ADHESIVE',
+      name: 'RIO Self Adhesive Fiberglass Mesh Tape',
+      subtitle: 'High-Strength Drywall Joint Tape',
+      image: '/assets/products/drywall/fiberglass-mesh/self-adhesive.jpg',
+      imageFit: 'cover',
+      description:
+        'Manufactured from 100% woven fiberglass mesh and coated with a high-performance latex water-based acrylic adhesive. Provides excellent crack resistance, strong adhesion, and easy application without pre-plastering.',
+      specs: [
+        { label: 'Product Type', value: 'Self Adhesive Fiberglass Mesh Tape' },
+        { label: 'Material', value: '100% Woven Fiberglass Mesh' },
+        { label: 'Adhesive Type', value: 'Latex Water-Based Acrylic' },
+        { label: 'Available GSM', value: '65 GSM' },
+        { label: 'Available Widths', value: '48 mm, 96 mm, 144 mm, 300 mm, 1000 mm' },
+        { label: 'Standard Length', value: '50 Meter (Custom lengths available)' },
+      ],
+      availableColors: ['White', 'Orange', 'Blue', 'Green', 'Yellow'],
+      features: [
+        'Self-adhesive for easy application',
+        'No pre-plastering required',
+        'Prevents cracks, blisters & bubbles',
+        'Moisture & mold resistant',
+      ],
+      applications: [
+        'Drywall Joint Reinforcement',
+        'Gypsum Board Joint Taping',
+        'Stucco Surface Repair',
+        'Wall & Ceiling Repairs',
+      ],
+    },
+    {
+      id: 'drywall-non-adhesive',
+      code: 'NON-ADHESIVE',
+      name: 'RIO Non-Adhesive Fiberglass Mesh Tape',
+      subtitle: 'Premium Fiberglass Reinforcement Mesh',
+      image: '/assets/products/drywall/fiberglass-mesh/non-adhesive.png',
+      imageFit: 'cover',
+      description:
+        'Lightweight yet high-strength reinforcement mesh designed to strengthen drywall joints, plaster, cement, and construction surfaces. Enhances joint durability, minimizes cracking, and resists moisture and mold.',
+      specs: [
+        { label: 'Product Type', value: 'Non-Adhesive Fiberglass Mesh Tape' },
+        { label: 'Material', value: 'Woven Fiberglass Mesh' },
+        { label: 'Available GSM', value: '45 GSM, 80 GSM, 110 GSM, 145 GSM' },
+        { label: 'Available Widths', value: '48 mm, 96 mm, 144 mm, 288 mm, 1000 mm' },
+        { label: 'Standard Length', value: '50 Meter (Custom lengths available)' },
+      ],
+      availableColors: ['White'],
+      features: [
+        'High tensile strength',
+        'Lightweight & flexible',
+        'Compatible with cement & joint compounds',
+        'Multiple GSM options (45–145 GSM)',
+      ],
+      applications: [
+        'Cement Plaster Reinforcement',
+        'EIFS & Exterior Wall Systems',
+        'Tile Backer Board Reinforcement',
+        'Construction & Renovation Projects',
+      ],
+    },
+  ],
+  gallery: [
+    { src: '/assets/products/drywall/fiberglass-mesh/self-adhesive.jpg', alt: 'RIO Self Adhesive Fiberglass Mesh Tape' },
+    { src: '/assets/products/drywall/fiberglass-mesh/non-adhesive.png', alt: 'RIO Non-Adhesive Fiberglass Mesh Tape' },
+  ],
+};

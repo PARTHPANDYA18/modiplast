@@ -73,6 +73,24 @@
   animation-play-state: paused;
 }
 
+@keyframes footer-marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-footer-marquee {
+  animation: footer-marquee-scroll 30s linear infinite;
+  will-change: transform;
+}
+
+.animate-footer-marquee:hover {
+  animation-play-state: paused;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
