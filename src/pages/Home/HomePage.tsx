@@ -1,8 +1,9 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, MapPin } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { PageSEO } from '../../components/SEO/PageSEO';
 import { HomeHero } from '../../components/Hero/HomeHero';
 import { ProductCard } from '../../components/ProductCard/ProductCard';
+import { NetworkSection } from '../../components/Network/NetworkSection';
 import { StatisticsSection } from '../../components/Statistics/StatisticsSection';
 import { BrandSection } from '../../components/BrandSection/BrandSection';
 import { MagneticButton } from '../../components/Animation/MagneticButton';
@@ -13,7 +14,6 @@ import { useGsapSectionReveal } from '../../hooks/useGsapReveal';
 export default function HomePage() {
   const productsRef = useGsapSectionReveal<HTMLElement>();
   const welcomeRef = useGsapSectionReveal<HTMLElement>();
-  const networkRef = useGsapSectionReveal<HTMLElement>();
   const whyRef = useGsapSectionReveal<HTMLElement>();
 
   return (
@@ -114,100 +114,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Our Network (Map + Restored State/City Table) */}
-      <section ref={networkRef} className="section-pad relative overflow-hidden bg-white">
-        <div className="container-modiplast">
-          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-5">
-              <span
-                data-reveal
-                className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#F12F38]"
-              >
-                Global &amp; Domestic Reach
-              </span>
-              <h2 data-reveal className="mt-2 text-3xl font-bold text-[#1E2257] sm:text-4xl">
-                Our Network
-              </h2>
-              <div data-reveal className="mt-3 h-1 w-14 rounded-full bg-[#F12F38]" />
-              <p data-reveal className="mt-4 text-base leading-relaxed text-[#4a4a4ab3]">
-                As an officially empanelled vendor, we actively secure the supply chains of national energy
-                and industrial giants including {COMPANY_INFO.empanelledClients.join(', ')}, while scaling
-                high-tonnage deliveries for global EPC and OEM partners.
-              </p>
-
-              <div data-reveal className="mt-6 flex items-center gap-3 rounded-xl border border-[#dcdedd] bg-[#f5f5f5] p-4">
-                <img
-                  src="/assets/icons/network-pin.png"
-                  alt="Network Hub"
-                  className="h-10 w-10 object-contain"
-                  loading="lazy"
-                />
-                <div>
-                  <p className="text-sm font-bold text-[#1E2257]">Ahmedabad Manufacturing Hubs</p>
-                  <p className="text-xs text-[#4a4a4ab3]">Unit-1 Naroda GIDC &amp; Unit-2 Odhav GIDC</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="lg:col-span-7" data-mask-reveal>
-              <div className="group relative overflow-hidden rounded-2xl border border-[#dcdedd] bg-[#f5f5f5] p-3 sm:p-4">
-                <img
-                  src="/assets/infrastructure/network-bg.jpg"
-                  alt="ModiPlast India Supply & Distribution Network Map"
-                  loading="lazy"
-                  className="w-full rounded-xl object-cover transition-transform duration-500 group-hover:scale-[1.02]"
-                />
-                <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[#dcdedd] pt-3 text-xs text-[#4a4a4ab3]">
-                  <span className="inline-flex items-center gap-1.5 font-medium text-[#1E2257]">
-                    <MapPin className="h-3.5 w-3.5 text-[#F12F38]" />
-                    Pan-India &amp; Global Export Supply Chain
-                  </span>
-                  <span className="font-mono-tech">EPC · OEM · Energy</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Restored Our Network Distribution Table */}
-          <div data-reveal className="mt-12">
-            <div className="overflow-x-auto rounded-xl border border-[#dcdedd] bg-white shadow-[0_4px_20px_rgba(1,16,28,0.06)]">
-              <table className="w-full min-w-[600px] border-collapse text-left">
-                <thead>
-                  <tr className="bg-[#F12F38] text-white">
-                    <th
-                      scope="col"
-                      className="w-[34%] border-r border-white/25 px-6 py-4 text-sm font-bold uppercase tracking-wider sm:text-base"
-                    >
-                      STATE / REGION
-                    </th>
-                    <th
-                      scope="col"
-                      className="px-6 py-4 text-sm font-bold uppercase tracking-wider sm:text-base"
-                    >
-                      CITY
-                    </th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[#dcdedd]">
-                  {COMPANY_INFO.networkTable.map((row, idx) => (
-                    <tr
-                      key={row.state}
-                      className={idx % 2 === 0 ? 'bg-white' : 'bg-[#f8f9fb]'}
-                    >
-                      <td className="border-r border-[#dcdedd] px-6 py-3.5 text-sm font-bold text-[#1E2257]">
-                        {row.state}
-                      </td>
-                      <td className="px-6 py-3.5 text-sm leading-relaxed text-[#01101c]/85">
-                        {row.cities}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* Our Presence — Redesigned Network Card Grid */}
+      <NetworkSection />
 
       {/* Statistics */}
       <StatisticsSection />
