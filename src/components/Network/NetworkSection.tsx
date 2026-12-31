@@ -54,7 +54,7 @@ export function NetworkSection() {
           <div className="lg:col-span-7" data-mask-reveal>
             <div className="group relative overflow-hidden rounded-2xl border border-[#dcdedd] bg-white p-3 shadow-[0_4px_18px_rgba(1,16,28,0.05)] sm:p-4">
               <img
-                src="/assets/infrastructure/network-bg.jpg"
+                src="/assets/infrastructure/pattimap.jpeg"
                 alt="ModiPlast India Supply & Distribution Network Map"
                 loading="lazy"
                 className="w-full rounded-xl object-cover transition-transform duration-500 group-hover:scale-[1.02]"
