@@ -117,9 +117,20 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Clean single copyright bottom bar */}
-        <div className="mt-12 border-t border-white/15 pt-6 text-center text-xs text-white/75">
-          <p>© {new Date().getFullYear()} ModiPlast Exim Pvt. Ltd. All rights reserved.</p>
+        {/* Clean copyright & Powered by Techinite bottom bar */}
+        <div className="mt-12 border-t border-white/15 pt-6 text-center text-xs text-white/80 sm:text-sm">
+          <p>All Rights Reserved to Modiplast Exim PVT. LTD.</p>
+          <p className="mt-1.5 text-white/70">
+            Powered by{' '}
+            <a
+              href="https://www.techinite.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-white underline decoration-[#F12F38] underline-offset-4 transition-colors hover:text-[#F12F38]"
+            >
+              Techinite
+            </a>
+          </p>
         </div>
       </div>
     </footer>
