@@ -64,7 +64,7 @@ export const COMPANY_INFO = {
     },
   ],
   statistics: [
-    { id: 'established', value: 2000, suffix: '+', label: 'Established in the year' },
+    { id: 'established', value: 2000, suffix: '', label: 'Established in the year' },
     { id: 'products', value: 56, suffix: '', label: 'Our Products' },
     { id: 'clients', value: 1000, suffix: '+', label: 'Happy Clients' },
   ],
@@ -94,26 +94,58 @@ export const COMPANY_INFO = {
         'We are committed to providing cost-effective, efficient, and sustainable solutions, backed by prompt service and strong client partnerships.',
     },
   ],
+  governmentAssociations: [
+    {
+      title: 'Bureau of Indian Standards (BIS), Ahmedabad',
+      subtitle: 'Manak Samvad Programme',
+      image: '/assets/events/vibrant-gujarat.png',
+      caption:
+        'Participation in the BIS Ahmedabad Manak Samvad initiative, reinforcing our commitment to national quality standards and regulatory compliance.',
+    },
+    {
+      title: 'Vibrant Gujarat Regional Conference',
+      subtitle: 'North Gujarat',
+      image: '/assets/events/bis-event-1.png',
+      caption:
+        'Engagement on the Vibrant Gujarat Regional Conference platform, supporting industrial growth and the Make in India initiative.',
+    },
+  ],
+  industryEvents: [
+    {
+      title: 'MSME Conclave Awards 2025',
+      subtitle: 'Award Ceremony',
+      image: '/assets/events/bis-event-2.png',
+      caption:
+        'ModiPlast Exim Pvt. Ltd. leadership accepting recognition at the Divya Bhaskar MSME Conclave Awards 2025 ceremony.',
+    },
+    {
+      title: "Jury's Choice Award — MSME Sector",
+      subtitle: 'Trophy & Certificate of Achievement',
+      image: '/assets/awards/bis-award-1.png',
+      caption:
+        "Awarded the Jury's Choice Award at the Divya Bhaskar MSME Conclave Awards 2025 for outstanding contribution to the MSME sector.",
+    },
+  ],
   events: [
     {
-      title: 'Bureau of Indian Standards – BIS event',
-      image: '/assets/events/bis-event-1.png',
-      caption: 'Engagement with government platforms, reinforcing our commitment to quality and compliance.',
-    },
-    {
-      title: 'Award ceremony',
-      image: '/assets/awards/bis-award-1.png',
-      caption: 'BIS 1st Position Award & National Recognition for manufacturing excellence.',
-    },
-    {
-      title: 'Vibrant Gujarat conference',
+      title: 'Bureau of Indian Standards (BIS), Ahmedabad',
       image: '/assets/events/vibrant-gujarat.png',
-      caption: 'Honors at Vibrant Gujarat under the "Make in India" initiative.',
+      caption: 'Participation in the BIS Ahmedabad Manak Samvad programme.',
     },
     {
-      title: 'Bureau of Indian Standards – BIS event',
+      title: 'Vibrant Gujarat Regional Conference',
+      image: '/assets/events/bis-event-1.png',
+      caption: 'Engagement at the Vibrant Gujarat Regional Conferences (North Gujarat).',
+    },
+    {
+      title: 'MSME Conclave Awards 2025 — Award Ceremony',
       image: '/assets/events/bis-event-2.png',
-      caption: 'Industry leadership and statutory compliance recognition.',
+      caption: 'Award ceremony at the Divya Bhaskar MSME Conclave Awards 2025.',
+    },
+    {
+      title: "Jury's Choice Award — Trophy & Certificate",
+      image: '/assets/awards/bis-award-1.png',
+      caption: "Divya Bhaskar MSME Conclave Awards 2025 Jury's Choice Award.",
     },
   ],
   quality: {

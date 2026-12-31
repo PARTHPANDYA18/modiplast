@@ -44,10 +44,10 @@ export function HomeHero() {
         transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
         className="relative mx-auto w-full"
       >
-        <div className="relative aspect-[16/9] max-h-[82vh] w-full overflow-hidden bg-[#01101c]">
+        <div className="relative aspect-video w-full overflow-hidden bg-[#01101c]">
           <video
             ref={videoRef}
-            className="h-full w-full object-cover"
+            className="block h-full w-full object-contain"
             src="/videos/modiplast-homepage.mp4"
             poster="/assets/hero/products-hero.png"
             autoPlay

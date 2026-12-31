@@ -173,42 +173,93 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Government Platforms & Events */}
+      {/* Government & Industry Engagement */}
       <section ref={eventsRef} className="section-pad bg-[#f5f5f5]">
         <div className="container-modiplast">
           <div className="mx-auto max-w-2xl text-center" data-reveal>
             <span className="font-mono-tech text-xs font-semibold uppercase tracking-[0.16em] text-[#F12F38]">
-              Engagement &amp; Compliance
+              Compliance &amp; Participation
             </span>
             <h2 className="mt-2 text-3xl font-bold text-[#1E2257] sm:text-4xl">
-              Government Platforms &amp; Industry Events
+              Government &amp; Industry Engagement
             </h2>
-            <p className="mt-3 text-sm text-[#4a4a4ab3] sm:text-base">
-              Engagement with government platforms, reinforcing our commitment to quality and compliance.
+            <div className="mx-auto mt-3 h-1 w-14 rounded-full bg-[#F12F38]" />
+            <p className="mt-4 text-sm leading-relaxed text-[#4a4a4ab3] sm:text-base">
+              Active participation across statutory quality forums, regional government platforms,
+              and industry recognition programmes.
             </p>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-            {COMPANY_INFO.events.map((ev, idx) => (
-              <div
-                key={`${ev.title}-${idx}`}
-                data-reveal
-                className="group overflow-hidden rounded-2xl border border-[#dcdedd] bg-white shadow-[0_2px_12px_rgba(1,16,28,0.04)] transition-all hover:border-[#F12F38]"
-              >
-                <div className="aspect-[16/11] overflow-hidden bg-[#f5f5f5]">
-                  <img
-                    src={ev.image}
-                    alt={ev.title}
-                    loading="lazy"
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                </div>
-                <div className="p-4">
-                  <h3 className="text-sm font-bold text-[#1E2257]">{ev.title}</h3>
-                  <p className="mt-1 text-xs leading-relaxed text-[#4a4a4ab3]">{ev.caption}</p>
-                </div>
-              </div>
-            ))}
+          {/* Subsection 1: Government & Institutional Associations */}
+          <div className="mt-12">
+            <div className="mb-6 flex items-center gap-3" data-reveal>
+              <span className="h-6 w-1 rounded-full bg-[#F12F38]" aria-hidden="true" />
+              <h3 className="text-xl font-bold text-[#1E2257] sm:text-2xl">
+                Government &amp; Institutional Associations
+              </h3>
+            </div>
+
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+              {COMPANY_INFO.governmentAssociations.map((item) => (
+                <article
+                  key={item.title}
+                  data-reveal
+                  className="group overflow-hidden rounded-2xl border border-[#dcdedd] bg-white shadow-[0_2px_12px_rgba(1,16,28,0.04)] transition-all duration-300 hover:-translate-y-1 hover:border-[#F12F38] hover:shadow-[0_14px_32px_rgba(1,16,28,0.09)]"
+                >
+                  <div className="aspect-[16/10] overflow-hidden bg-[#f8f9fb]">
+                    <img
+                      src={item.image}
+                      alt={item.title}
+                      loading="lazy"
+                      className="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="p-6">
+                    <span className="font-mono-tech text-[11px] font-semibold uppercase tracking-[0.14em] text-[#F12F38]">
+                      {item.subtitle}
+                    </span>
+                    <h4 className="mt-1.5 text-lg font-bold text-[#1E2257]">{item.title}</h4>
+                    <p className="mt-2 text-sm leading-relaxed text-[#4a4a4ab3]">{item.caption}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+
+          {/* Subsection 2: Industry Exhibitions & Events */}
+          <div className="mt-14">
+            <div className="mb-6 flex items-center gap-3" data-reveal>
+              <span className="h-6 w-1 rounded-full bg-[#1E2257]" aria-hidden="true" />
+              <h3 className="text-xl font-bold text-[#1E2257] sm:text-2xl">
+                Industry Exhibitions &amp; Events
+              </h3>
+            </div>
+
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+              {COMPANY_INFO.industryEvents.map((item) => (
+                <article
+                  key={item.title}
+                  data-reveal
+                  className="group overflow-hidden rounded-2xl border border-[#dcdedd] bg-white shadow-[0_2px_12px_rgba(1,16,28,0.04)] transition-all duration-300 hover:-translate-y-1 hover:border-[#F12F38] hover:shadow-[0_14px_32px_rgba(1,16,28,0.09)]"
+                >
+                  <div className="aspect-[16/10] overflow-hidden bg-[#f8f9fb]">
+                    <img
+                      src={item.image}
+                      alt={item.title}
+                      loading="lazy"
+                      className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="p-6">
+                    <span className="font-mono-tech text-[11px] font-semibold uppercase tracking-[0.14em] text-[#F12F38]">
+                      {item.subtitle}
+                    </span>
+                    <h4 className="mt-1.5 text-lg font-bold text-[#1E2257]">{item.title}</h4>
+                    <p className="mt-2 text-sm leading-relaxed text-[#4a4a4ab3]">{item.caption}</p>
+                  </div>
+                </article>
+              ))}
+            </div>
           </div>
         </div>
       </section>
