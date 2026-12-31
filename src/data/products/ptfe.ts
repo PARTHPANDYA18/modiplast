@@ -10,19 +10,19 @@ export const PTFE_CATEGORY: ProductCategory = {
   bannerImage: '/assets/products/ptfe-thread-seal-banner.png',
   standardRef: 'BIS IS 14643:1999 (CM/L-7200290412)',
   introduction:
-    'Manufactured at our ISO 9001 certified Ahmedabad facility across five density grades — ECO, Standard, Prime, Gold, and Elite — covering everyday plumbing fittings through BIS-certified high-pressure PNG, CNG, and LPG gas connections.',
+    'Manufactured at our ISO 9001 certified Ahmedabad facility across six density grades — ECO, Standard, Prime, Max, Gold, and Elite — covering everyday plumbing fittings through BIS-certified high-pressure PNG, CNG, and LPG gas connections.',
   description:
     'Precision-cut PTFE thread seal tapes engineered for smooth, uniform wrapping, flexibility, and dependable zero-leakage sealing across plumbing, hardware, solvent, UPVC/CPVC, oil, gas, and petroleum pipeline systems.',
   brands: ['Rio', 'Elite'],
   features: [
     'Complies with BIS IS 14643:1999 (CM/L-7200290412) for Elite grade',
     'Precision-cut widths with ultra-thin uniform thickness for smooth wrapping',
-    'Five engineered density grades from 0.20 g/cm³ to 0.60 g/cm³',
+    'Five engineered density grades from 0.20 g/cm³ to 0.60 g/cm³ plus high-density RIO MAX',
     'Strong leak resistance for plumbing, industrial, and gas pipeline networks',
   ],
   specifications: [
     { label: 'Standard Compliance', value: 'BIS IS 14643:1999 (CM/L-7200290412)' },
-    { label: 'Available Variants', value: 'ECO, Standard, Prime, Gold, Elite (5 Grades)' },
+    { label: 'Available Variants', value: 'ECO, Standard, Prime, Max, Gold, Elite (6 Grades)' },
     { label: 'Density Range', value: '0.20 g/cm³ – 0.60 g/cm³' },
     { label: 'Quality System', value: 'ISO 9001 Certified (QMS & QAP)' },
     { label: 'Available Brands', value: 'Rio, Elite' },
@@ -40,7 +40,7 @@ export const PTFE_CATEGORY: ProductCategory = {
       code: 'ECO',
       name: 'ECO PTFE Thread Seal Tape',
       subtitle: '12 mm × 0.1 mm × 8 m | 0.20 g/cm³ Density',
-      image: '/assets/products/ptfe/eco/eco.png',
+      image: '/assets/products/ptfe/eco/eco.jpg',
       imageFit: 'contain',
       description:
         'Precision-cut 12 mm width with ultra-thin 0.1 mm thickness for smooth, uniform wrapping. Engineered at 0.20 g/cm³ density to deliver excellent sealing, flexibility, and leak resistance with an optimized 8-meter length for plumbing and hardware fittings.',
@@ -88,7 +88,7 @@ export const PTFE_CATEGORY: ProductCategory = {
       code: 'PRIME',
       name: 'Prime PTFE Thread Seal Tape',
       subtitle: '12.5 mm × 0.1 mm × 10 m | 0.35 g/cm³ Density',
-      image: '/assets/products/ptfe/prime/prime.png',
+      image: '/assets/products/ptfe/prime/prime.jpg',
       imageFit: 'contain',
       description:
         'Precision-cut 12.5 mm width with ultra-thin 0.1 mm thickness for smooth, uniform wrapping. Engineered at 0.35 g/cm³ density to deliver excellent sealing, flexibility, and leak resistance across plumbing, industrial, solvent, and UPVC/CPVC fittings.',
@@ -108,11 +108,37 @@ export const PTFE_CATEGORY: ProductCategory = {
       applications: ['Plumbing Fittings', 'Industrial Fittings', 'Solvent, UPVC & CPVC Fittings'],
     },
     {
+      id: 'ptfe-max',
+      code: 'MAX',
+      badgeClass: 'bg-[#F5C518] text-[#1E2257]',
+      inquiryButtonLabel: 'Inquire for RIO MAX',
+      name: 'RIO MAX™ High Density PTFE Thread Seal Tape',
+      subtitle: '12.5 mm × 0.11 mm × 12 m',
+      image: '/assets/products/ptfe/max/max.jpg',
+      imageFit: 'contain',
+      description:
+        'Professional-grade 12.5 mm width with 0.11 mm thickness for robust, heavy-duty sealing. Engineered from premium 100% virgin PTFE for heavy-duty sealing across LPG & PNG pipelines, water supply systems, and industrial applications.',
+      specs: [
+        { label: 'Width', value: '12.5 mm' },
+        { label: 'Thickness', value: '0.11 mm' },
+        { label: 'Length', value: '12 m' },
+        { label: 'Type', value: 'High Density' },
+        { label: 'Brand', value: 'Rio Max' },
+      ],
+      features: [
+        'High-density 100% virgin PTFE',
+        'Leak-proof gas & water grade',
+        'Chemical & corrosion resistant',
+        'Extended 12-meter length',
+      ],
+      applications: ['LPG & PNG Pipelines', 'Water Supply Systems', 'Industrial Applications'],
+    },
+    {
       id: 'ptfe-gold',
       code: 'GOLD',
       name: 'Gold PTFE Thread Seal Tape',
       subtitle: '12.5 mm × 0.1 mm × 12 m | 0.50 g/cm³ Density',
-      image: '/assets/products/ptfe/gold/gold.png',
+      image: '/assets/products/ptfe/gold/gold.jpg',
       imageFit: 'contain',
       description:
         'Precision-cut 12.5 mm width with ultra-thin 0.1 mm thickness for smooth, uniform wrapping. Engineered at 0.50 g/cm³ high density for heavy-duty sealing across gas line fittings, industrial fittings, and high-pressure PNG, CNG, and LPG connections.',
@@ -162,10 +188,11 @@ export const PTFE_CATEGORY: ProductCategory = {
     },
   ],
   gallery: [
-    { src: '/assets/products/ptfe/eco/eco.png', alt: 'ECO PTFE Thread Seal Tape' },
+    { src: '/assets/products/ptfe/eco/eco.jpg', alt: 'ECO PTFE Thread Seal Tape' },
     { src: '/assets/products/ptfe/standard/standard.jpg', alt: 'Standard PTFE Thread Seal Tape' },
-    { src: '/assets/products/ptfe/prime/prime.png', alt: 'Prime PTFE Thread Seal Tape' },
-    { src: '/assets/products/ptfe/gold/gold.png', alt: 'Gold PTFE Thread Seal Tape' },
+    { src: '/assets/products/ptfe/prime/prime.jpg', alt: 'Prime PTFE Thread Seal Tape' },
+    { src: '/assets/products/ptfe/max/max.jpg', alt: 'RIO MAX™ High Density PTFE Thread Seal Tape' },
+    { src: '/assets/products/ptfe/gold/gold.jpg', alt: 'Gold PTFE Thread Seal Tape' },
     { src: '/assets/products/ptfe/elite/elite.png', alt: 'Elite PTFE Thread Seal Tape' },
   ],
 };

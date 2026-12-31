@@ -45,12 +45,16 @@ export function ProductVariantCard({ variant, categoryName, index }: ProductVari
         >
           <div className="flex flex-wrap items-center gap-2">
             {variant.code && (
-              <span className="font-mono-tech rounded-md bg-[#F12F38] px-2.5 py-1 text-xs font-bold uppercase tracking-wider text-white">
+              <span
+                className={`font-mono-tech rounded-md px-2.5 py-1 text-xs font-bold uppercase tracking-wider ${
+                  variant.badgeClass || 'bg-[#F12F38] text-white'
+                }`}
+              >
                 {variant.code}
               </span>
             )}
             <span className="font-mono-tech text-xs font-semibold uppercase tracking-wider text-[#1E2257]">
-              Variant 0{index + 1}
+              Variant {String(index + 1).padStart(2, '0')}
             </span>
           </div>
 
@@ -117,7 +121,7 @@ export function ProductVariantCard({ variant, categoryName, index }: ProductVari
               to={`/contact?product=${encodeURIComponent(inquiryLabel)}`}
               className="inline-flex items-center gap-2 rounded-lg bg-[#F12F38] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#d42029]"
             >
-              <span>Inquire for {variant.code || variant.name}</span>
+              <span>{variant.inquiryButtonLabel || `Inquire for ${variant.code || variant.name}`}</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
           </div>

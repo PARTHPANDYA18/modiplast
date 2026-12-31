@@ -6,6 +6,8 @@ export interface ProductSpec {
 export interface ProductVariant {
   id: string;
   code?: string;
+  badgeClass?: string;
+  inquiryButtonLabel?: string;
   name: string;
   subtitle?: string;
   image: string;
